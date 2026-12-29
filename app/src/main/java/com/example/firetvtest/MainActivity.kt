@@ -9,7 +9,7 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
 
         val imageView = ImageView(this).apply {
-            setImageResource(R.drawable.test_dummy)
+            setImageResource(R.drawable.dummy)
             scaleType = ImageView.ScaleType.FIT_CENTER
             setBackgroundColor(android.graphics.Color.BLACK)
         }
